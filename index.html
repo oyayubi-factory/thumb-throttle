@@ -60,7 +60,7 @@
             <!-- ブランドロゴ＆OYAYUBI FAC. -->
             <a href="#" class="flex items-center gap-3 group">
                 <div class="w-11 h-11 rounded-lg overflow-hidden bg-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-                    <img src="oyayubi-logo.png" alt="おやゆびふぁくとりー OYAYUBI FAC. ロゴ" class="w-full h-full object-contain">
+                    <img src="./images/oyayubi-logo.png" alt="おやゆびふぁくとりー OYAYUBI FAC. ロゴ" class="w-full h-full object-contain">
                 </div>
                 <span class="font-mech font-bold text-lg sm:text-xl tracking-wider text-factory-ink uppercase">OYAYUBI FAC.</span>
             </a>
@@ -129,21 +129,16 @@
                     </div>
                 </div>
 
-                <!-- 右側：製品写真プレースホルダー（後から実車写真に差し替え可能） -->
+                <!-- 右側：製品写真（① TOP画像 ./images/top.jpg） -->
                 <div class="lg:col-span-5">
                     <div class="relative rounded-2xl overflow-hidden border border-factory-border bg-white shadow-xl">
-                        <!-- 
-                            【画像差し替えガイド】
-                            実際に撮影したハンドル周りの装着写真に差し替える場合は、
-                            下記の <img> タグの src="..." を画像のファイル名（例: ./images/main.jpg）に変更してください。
-                        -->
                         <img 
-                            src="https://placehold.co/800x600/f1f5f9/1e3a8a?text=Handlebar+Setup+Photo" 
-                            alt="オフロードバイクのハンドルに装着したサムスロットル" 
+                            src="./images/top.jpg" 
+                            alt="オフロードバイク用サムスロットル本体" 
                             class="w-full h-auto object-cover aspect-[4/3]"
                         >
                         <div class="p-4 bg-slate-900 text-white border-t border-slate-800 flex items-center justify-between text-xs">
-                            <span><i class="fa-solid fa-camera text-sky-400 mr-1.5"></i>ハンドル周り装着イメージ</span>
+                            <span><i class="fa-solid fa-camera text-sky-400 mr-1.5"></i>サムスロットル本体</span>
                             <span class="font-mech text-slate-300">OYAYUBI FAC.</span>
                         </div>
                     </div>
@@ -197,6 +192,24 @@
                 </p>
             </div>
         </div>
+
+        <!-- ⑤ 装着イメージ（森の中＆雪山） -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="rounded-2xl overflow-hidden border border-factory-border bg-white shadow-sm">
+                <img src="./images/install_forest.jpg" alt="ハードエンデューロ・森の中での装着イメージ" class="w-full h-auto object-cover aspect-[4/3]">
+                <div class="p-3.5 bg-slate-900 text-white text-xs flex items-center justify-between">
+                    <span><i class="fa-solid fa-tree text-emerald-400 mr-1.5"></i>HARD ENDURO / TRAIL 装着イメージ</span>
+                    <span class="font-mech text-slate-300">OYAYUBI FAC.</span>
+                </div>
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-snow-border bg-white shadow-sm">
+                <img src="./images/install_snow.jpg" alt="スノーバイク・雪山での装着イメージ" class="w-full h-auto object-cover aspect-[4/3]">
+                <div class="p-3.5 bg-sky-900 text-white text-xs flex items-center justify-between">
+                    <span><i class="fa-regular fa-snowflake text-sky-300 mr-1.5"></i>SNOW BIKE 装着イメージ</span>
+                    <span class="font-mech text-sky-200">OYAYUBI FAC.</span>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- ==================== スノーバイク用途の提案セクション ==================== -->
@@ -204,12 +217,11 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                 
-                <!-- 画像エリア -->
+                <!-- 画像エリア（⑤ 雪山装着イメージ ./images/install_snow.jpg） -->
                 <div class="lg:col-span-5 order-2 lg:order-1">
                     <div class="rounded-2xl overflow-hidden border border-snow-border bg-white shadow-lg">
-                        <!-- スノーバイク・防寒グローブ装着イメージ -->
                         <img 
-                            src="https://placehold.co/800x600/e0f2fe/0284c7?text=Snow+Bike+Setup" 
+                            src="./images/install_snow.jpg" 
                             alt="スノーバイク（ティンバースレッド等）でのサムスロットル操作イメージ" 
                             class="w-full h-auto object-cover aspect-[4/3]"
                         >
@@ -422,6 +434,45 @@
                     </p>
                 </div>
             </div>
+
+            <!-- ② 基本セット・③ カラーオプション・④ ワイヤー測り方ガイド -->
+            <div class="mt-14 pt-12 border-t border-factory-border space-y-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- ② 基本セット全体画像 -->
+                    <div class="bg-factory-light border border-factory-border rounded-2xl overflow-hidden">
+                        <img src="./images/set.jpg" alt="基本セット全体画像（サムスロットル本体・スロットルワイヤー）" class="w-full h-auto object-cover aspect-[4/3]">
+                        <div class="p-4">
+                            <h3 class="font-bold text-factory-ink text-sm">基本セット構成（サムスロットル本体・スロットルワイヤー）</h3>
+                            <p class="text-xs text-factory-sub mt-1">取り付けに必要な基本一式セットです。</p>
+                        </div>
+                    </div>
+
+                    <!-- ③ カラー変更・選択オプション一覧 -->
+                    <div class="bg-factory-light border border-factory-border rounded-2xl overflow-hidden">
+                        <img src="./images/options.jpg" alt="カラー変更・選択オプション一覧（グリップ N・T・S とカラーワイヤー）" class="w-full h-auto object-cover aspect-[4/3]">
+                        <div class="p-4">
+                            <h3 class="font-bold text-factory-ink text-sm">カラー変更・選択オプション一覧（グリップ N / T / S・カラーワイヤー）</h3>
+                            <p class="text-xs text-factory-sub mt-1">※ グリップ「S」は黒・緑・赤のみ。マーブルカラーは事前相談となります。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ④ スロットルワイヤーの測り方ガイド（内容変更なし・縮尺調整のみ） -->
+                <div class="bg-factory-light border border-factory-border rounded-2xl p-4 sm:p-6">
+                    <div class="mb-3">
+                        <h3 class="font-bold text-factory-ink text-base flex items-center gap-2">
+                            <i class="fa-solid fa-ruler text-factory-accent"></i>
+                            <span>スロットルワイヤーの測り方ガイド（特注寸法をご希望の場合）</span>
+                        </h3>
+                        <p class="text-xs text-factory-sub mt-1">
+                            ※ ゼロ位置ズレ防止のため採寸図の内容は変更せずそのまま掲載しています。アウター全長・インナー突き出し量をご確認のうえご相談ください。
+                        </p>
+                    </div>
+                    <div class="rounded-xl overflow-hidden border border-factory-border bg-white p-2 sm:p-4">
+                        <img src="./images/measure.png" alt="スロットルワイヤーの測り方ガイド" class="w-full max-w-full h-auto block object-contain">
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -521,124 +572,73 @@
                         </p>
                     </div>
 
-                    <!-- 実際の商品画像（見本）＋色合い注意文 -->
-                    <div class="rounded-xl border border-factory-border bg-factory-light p-4">
-                        <div class="text-xs font-bold text-factory-ink mb-2 flex items-center gap-1.5">
+                    <!-- 実際の商品画像見本 -->
+                    <div class="bg-factory-light border border-factory-border rounded-xl p-4 space-y-2.5">
+                        <div class="text-xs font-bold text-factory-ink flex items-center gap-1.5">
                             <i class="fa-solid fa-image text-factory-accent"></i>
-                            <span>商品・グリップ・ワイヤー見本</span>
+                            <span>商品画像見本（セット構成・カラー目安）</span>
                         </div>
-                        <!-- 
-                            【商品見本画像差し替えガイド】
-                            実際の商品写真（本体・グリップ・ワイヤー等）が揃ったら、
-                            下の src="..." を実際の画像ファイル名に差し替えてください。
-                        -->
-                        <img 
-                            src="https://placehold.co/800x450/f1f5f9/0f172a?text=Product+%26+Grip+Sample+Photo" 
-                            alt="サムスロットル本体・グリップ・ワイヤーの商品見本" 
-                            class="w-full h-auto object-cover aspect-[16/9] rounded-lg border border-factory-border bg-white mb-2.5"
-                        >
-                        <p class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2.5 leading-relaxed">
-                            ※ 写真は仕様・形状のイメージ見本です。撮影環境やご覧の画面設定、部材ロットの違いによって<strong>実際の色合いは変わることがあるため、色味はあまりあてにせず目安としてご覧ください。</strong>
+                        <div class="rounded-lg overflow-hidden border border-factory-border bg-white">
+                            <img src="./images/set.jpg" alt="サムスロットル基本セット商品画像見本" class="w-full h-auto object-cover aspect-[16/9]">
+                        </div>
+                        <p class="text-[11px] text-amber-800 leading-relaxed">
+                            ※ 商品見本画像の色合いは撮影環境やモニター表示・入荷ロット差により変わるため、色味はおおよその目安としてご確認ください。
                         </p>
                     </div>
                 </div>
 
-                <div class="mt-6 pt-5 border-t border-factory-border flex items-center justify-between text-xs text-factory-sub">
-                    <span><i class="fa-solid fa-box-open text-factory-ink mr-1.5"></i>発送方法：レターパック / 宅急便コンパクト等</span>
-                    <span class="text-factory-ink font-bold">全国発送対応</span>
+                <div class="mt-6 pt-5 border-t border-factory-border flex items-start gap-3">
+                    <i class="fa-solid fa-box-open text-factory-sub mt-1"></i>
+                    <div class="text-xs sm:text-sm">
+                        <span class="font-bold text-factory-ink block mb-0.5">発送・送料について</span>
+                        <span class="text-factory-sub">送料は別途となります。発送地域・同梱内容に合わせてお見積り時にご案内いたします。</span>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- 下段：3. 注意事項・免責事項（IMPORTANT NOTICE / 免責事項） -->
-        <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-6 sm:p-8 shadow-sm">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-6 border-b border-amber-200">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">
-                        <i class="fa-solid fa-triangle-exclamation"></i>
-                    </div>
-                    <div>
-                        <span class="font-mech text-xs font-bold tracking-widest text-amber-700 uppercase block">IMPORTANT NOTICE</span>
-                        <h3 class="text-lg sm:text-xl font-black text-factory-ink">注意事項・免責事項（必ずお読みください）</h3>
-                    </div>
-                </div>
-                <span class="inline-block px-3 py-1 rounded bg-red-50 border border-red-200 text-red-700 text-xs font-bold self-start sm:self-center">
-                    クローズドコース・競技専用部品
-                </span>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm leading-relaxed">
-                <!-- 項目1 -->
-                <div class="bg-white border border-amber-200 rounded-xl p-4 sm:p-5">
-                    <h4 class="font-bold text-amber-800 mb-1.5 flex items-center gap-2">
-                        <i class="fa-solid fa-ban"></i>
-                        <span>【競技用専用部品・公道走行不可】</span>
-                    </h4>
-                    <p class="text-factory-sub">
-                        本製品はクローズドコース・競技・オフロード走行専用のカスタムパーツです。保安基準適合品ではありませんので、<strong>公道での使用は絶対にしないでください。</strong>
-                    </p>
-                </div>
-
-                <!-- 項目2 -->
-                <div class="bg-white border border-amber-200 rounded-xl p-4 sm:p-5">
-                    <h4 class="font-bold text-amber-800 mb-1.5 flex items-center gap-2">
-                        <i class="fa-solid fa-screwdriver-wrench"></i>
-                        <span>【取り付け・始動前の安全確認】</span>
-                    </h4>
-                    <p class="text-factory-sub">
-                        取り付けにはワイヤーの取り回しや遊び（フリープレイ）の適切な調整が必要です。装着後は必ずエンジン始動前・走行前に、<strong>ハンドルを左右にフルロックさせた状態でアクセルの戻りや引っかかりがないか</strong>を確認してください。
-                    </p>
-                </div>
-
-                <!-- 項目3 -->
-                <div class="bg-white border border-amber-200 rounded-xl p-4 sm:p-5">
-                    <h4 class="font-bold text-amber-800 mb-1.5 flex items-center gap-2">
-                        <i class="fa-solid fa-shield-halved"></i>
-                        <span>【免責事項】</span>
-                    </h4>
-                    <p class="text-factory-sub">
-                        本製品の使用および取り付けに起因する車両の故障、事故、怪我等の損害について、製作者は一切の責任を負いかねます。整備知識のある方の管理のもと、自己責任にて安全に配慮してご使用ください。
-                    </p>
-                </div>
-
-                <!-- 項目4 -->
-                <div class="bg-white border border-amber-200 rounded-xl p-4 sm:p-5">
-                    <h4 class="font-bold text-amber-800 mb-1.5 flex items-center gap-2">
-                        <i class="fa-solid fa-arrows-rotate"></i>
-                        <span>【キャブ車・仕様変更・色合いについて】</span>
-                    </h4>
-                    <p class="text-factory-sub">
-                        TPI・TBI・各種インジェクション車（特殊ワイヤー形状を除く）を標準対象としています。キャブレター車は引きしろが大きく操作性がシビアになるため直接ご相談ください。また、見本画像の色味は目安とし、あらかじめご了承ください。
-                    </p>
-                </div>
-            </div>
+        <!-- 下段：注意事項・免責事項 -->
+        <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-6 sm:p-8 space-y-4">
+            <h3 class="text-lg sm:text-xl font-black text-factory-ink flex items-center gap-2.5">
+                <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
+                <span>ご購入・ご使用にあたっての注意事項（免責事項）</span>
+            </h3>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-factory-sub leading-relaxed">
+                <li class="flex items-start gap-2">
+                    <span class="text-amber-700 font-bold">1.</span>
+                    <span>本製品は<strong>クローズドコース・競技専用カスタム部品</strong>です。公道走行車両への装着・使用は想定しておりません。</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-amber-700 font-bold">2.</span>
+                    <span>装着にあたっては、ハンドルバー・レバー・ハンドガード等との干渉がないこと、およびハンドルを左右いっぱいに切った状態でもスロットルワイヤーの突っ張りや回転数の上昇が起きないことを必ず点検・調整のうえご使用ください。</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-amber-700 font-bold">3.</span>
+                    <span>走行前には必ずスロットルレバーのスムーズな作動と戻り（全閉位置への確実な復帰）を確認してください。泥・水・雪・氷の付着による固着や転倒後の変形・破損がある場合は直ちに使用を中止してください。</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="text-amber-700 font-bold">4.</span>
+                    <span>本製品の取り付け・使用・整備不備・転倒等に起因する車両の損傷、事故、怪我、その他一切の損害について、当方では責任を負いかねます。あらかじめご了承のうえご注文ください。</span>
+                </li>
+            </ul>
         </div>
     </section>
 
-    <!-- ==================== 注文・問い合わせコーナー（内訳＋合算自動計算） ==================== -->
+    <!-- ==================== 注文・問い合わせコーナー ==================== -->
     <section id="order" class="py-16 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6">
-        <div class="text-center mb-10">
+        <div class="text-center max-w-2xl mx-auto mb-10">
             <span class="font-mech text-factory-accent font-bold tracking-widest text-sm uppercase">ORDER &amp; INQUIRY</span>
-            <h2 class="text-2xl sm:text-4xl font-black text-factory-ink mt-1">注文・問い合わせコーナー</h2>
+            <h2 class="text-2xl sm:text-4xl font-black text-factory-ink mt-1">注文・問い合わせ文面作成</h2>
             <p class="text-factory-sub text-sm sm:text-base mt-3">
-                TPI・TBI・各種インジェクション車のご注文から適合・カスタム相談までこちらから行えます。項目を選ぶと内訳・合算金額と送信文面が自動作成されます。
+                ご希望の仕様を選択・入力すると、内訳金額と連絡用メッセージが自動作成されます。コピーしてX（DM）またはGmailへお送りください。
             </p>
         </div>
 
-        <div class="bg-white border border-factory-border rounded-2xl p-6 sm:p-8 shadow-lg">
-            <!-- キャブレター車についての案内バナー -->
-            <div class="mb-6 bg-amber-50 border border-amber-300 rounded-xl p-4 text-xs sm:text-sm text-amber-900 leading-relaxed flex items-start gap-3">
-                <i class="fa-solid fa-circle-exclamation text-amber-700 mt-0.5 shrink-0"></i>
-                <div>
-                    <strong>【キャブレター車をご検討の方へ】</strong>
-                    キャブ車はスロットルの引きしろが大きく操作性（コントロール性）がシビアになるため、通常のバリエーションからは外しております。製作自体は可能ですので、ご希望の方は下記の選択肢や要望欄にご記入のうえ、メッセージにて直接ご相談ください。
-                </div>
-            </div>
-
-            <!-- ご用件種別 -->
-            <div class="mb-6">
+        <div class="bg-white border border-factory-border rounded-3xl p-6 sm:p-10 shadow-lg">
+            <!-- ご用件選択 -->
+            <div class="mb-5">
                 <label for="requestType" class="block text-xs font-bold text-factory-ink mb-2">
-                    ご用件（注文・相談）
+                    ご用件（注文希望・適合相談など）
                 </label>
                 <select 
                     id="requestType" 
